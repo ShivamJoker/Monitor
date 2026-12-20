@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 209,
-    "timeDay": 280,
-    "timeWeek": 238,
-    "timeMonth": 257,
-    "timeYear": 207,
+    "timeDay": 281,
+    "timeWeek": 255,
+    "timeMonth": 259,
+    "timeYear": 208,
     "dailyMinutesDown": {}
   },
   {
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/server.ylight.xyz.ico",
     "slug": "ylight-server",
     "status": "down",
-    "uptime": "15.48%",
+    "uptime": "15.47%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 16,
+      "2026-12-20": 17,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -397,8 +398,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   }
 ]
